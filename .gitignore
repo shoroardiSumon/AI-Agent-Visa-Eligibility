@@ -1,0 +1,31 @@
+# Environment variables (contains sensitive information)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Uploads and temporary files
+uploads/
+*.tmp
+*.log
+
+# FAISS indexes (can be regenerated)
+*.bin
+*_chunks.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

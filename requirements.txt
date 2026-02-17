@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+openai
+faiss-cpu
+python-multipart
+PyPDF2
+python-docx
+langchain
+langchain-text-splitters
+pycryptodome
+python-dotenv
+pillow
+pytesseract
+numpy
